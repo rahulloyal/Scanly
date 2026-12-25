@@ -139,9 +139,10 @@ This showcase repository and its documentation are licensed under the [MIT Licen
 
 <!-- GREENPULSE:START -->
 ### Project Pulse
-- Refresh README and inline docs to reflect new QR generation options and usage patterns.  
-- Expand test coverage for edge‑case inputs and error handling; integrate CI linting.  
-- Audit npm dependencies for security updates and evaluate performance of the encoding library.
 
-*Generated on Dec 25, 2026*
+#### Next Iteration Idea
+- Add a server‑side endpoint that returns a PNG QR for a given URL, enabling integration with CI pipelines and reducing client‑side processing.  
+- Introduce unit tests for the QR generation logic using a deterministic seed, ensuring consistent output across environments and simplifying future refactors.  
+
+*Generated on 2026‑12‑25*
 <!-- GREENPULSE:END -->
