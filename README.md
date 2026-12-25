@@ -136,3 +136,12 @@ Get in touch or follow the developer's work:
 
 ## 📄 License
 This showcase repository and its documentation are licensed under the [MIT License](LICENSE).
+
+<!-- GREENPULSE:START -->
+### Project Pulse
+- Refresh README and inline docs to reflect new QR generation options and usage patterns.  
+- Expand test coverage for edge‑case inputs and error handling; integrate CI linting.  
+- Audit npm dependencies for security updates and evaluate performance of the encoding library.
+
+*Generated on Dec 25, 2026*
+<!-- GREENPULSE:END -->
